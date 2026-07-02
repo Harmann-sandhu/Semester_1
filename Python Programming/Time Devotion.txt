@@ -1,0 +1,10 @@
+Tutorials:
+	Python For Everybody by Dr Chuck - 47 Hours
+
+Git and Github:
+	The Git Parable by Tom Preston.
+	Git from the Bottom up by John Wiegley.
+	https://www.youtube.com/watch?v=zTjRZNkhiEU&t=11915s
+		
+	8 Hours 36 Minutes
+						
